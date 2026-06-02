@@ -1,10 +1,6 @@
-================================================================================
-  YNet: Multi-Task Learning for Crack Segmentation & Stress-Strain Prediction
-================================================================================
-
 Overview
 --------
-This project implements a multi-task deep learning framework (YNet) that jointly
+This project implements a multi-task deep learning framework that jointly
 performs crack segmentation and stress-strain curve prediction from RVE
 (Representative Volume Element) images of composite materials.
 
@@ -85,5 +81,5 @@ Model Architecture
 
 Output Metrics
 --------------
-  Segmentation: Dice, IoU, Recall, F1-score
-  Regression:   R^2 (Stress), MAE (Strain), MAE (Stress)
+  Segmentation: Dice, IoU
+  Regression:   R^2, MAE
